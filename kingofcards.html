@@ -18,12 +18,12 @@ const CONFIG = {
     browserTitle: "Order Finder",            // text on the browser tab
     heading:      "Order finder",            // big title on the card ("" hides it)
     subheading:   "Open an order in the King of Cards admin.",  // small line under it ("" hides it)
-    placeholder:  "Order ID or SKU",         // grey hint inside the box
+    placeholder:  "Order ID or Card Code",         // grey hint inside the box
     button:       "Open",                    // button label
-    emptyError:   "Enter an order ID or SKU.", // message when the box is empty
+    emptyError:   "Please enter an Order ID or Card Code.", // message when the box is empty
     skuNotFound:  "SKU not found in the store. Opened store search instead.",
-    statusReady:  "SKU lookup ready",        // small line under the button (shows card count after it)
-    statusOff:    "SKU lookup offline, store search will be used"
+    statusReady:  "READY",        // small line under the button (shows card count after it)
+    statusOff:    "Lookup Offline"
   },
 
   /* ---------- Where links go ---------- */
@@ -39,7 +39,7 @@ const CONFIG = {
   store: {
     url:       "https://kingofcards.in",   // your shop address, no slash at the end
     skuPattern:"^[A-Za-z]+[0-9]",          // SKU = starts with letters then a digit (KNKC4079). Order IDs that are only digits never match.
-    cacheHours: 6,                         // how long the card list is remembered in the browser (0 = always refresh)
+    cacheHours: 0,                         // how long the card list is remembered in the browser (0 = always refresh)
     fallbackToSearch: true,                // true = if SKU isn't found (or lookup fails), open the store's search page for it
     showStatus: true                       // small line under the button showing if SKU lookup is working
   },
@@ -64,6 +64,7 @@ const CONFIG = {
     "purple",
     "seagreen",
     "crimson",
+     "cyan",
     "teal",
     "#F59E0B"      // amber
   ],
